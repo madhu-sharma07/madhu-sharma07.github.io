@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madhu Sharma | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fbf9ff;
+    color: #302944;
+    line-height: 1.7;
+}
+
+header {
+    background: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 12px #ddd;
+}
+
+.logo {
+    color: #8056a8;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #40344f;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a36acb;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #f1e8ff, #fff0f6);
+}
+
+.hero h1 {
+    font-size: 44px;
+    color: #704a99;
+    margin-bottom: 12px;
+}
+
+.hero h3 {
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #8056a8;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+section {
+    padding: 65px 10%;
+}
+
+h2 {
+    text-align: center;
+    color: #8056a8;
+    margin-bottom: 28px;
+    font-size: 29px;
+}
+
+.about {
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+}
+
+.skills, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #e8def1;
+}
+
+.card h3 {
+    color: #8056a8;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+#contact {
+    text-align: center;
+    background: #f2eaff;
+}
+
+.contact-links a {
+    display: inline-block;
+    margin: 10px;
+    color: #704a99;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer {
+    background: #302944;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 6px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Madhu Sharma</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Hi, I'm Madhu Sharma 👋</h1>
+    <h3>B.Tech CSE Core Student | Aspiring Software Developer</h3>
+    <p>
+        Exploring technology, programming and artificial intelligence.
+        Learning by building projects and turning ideas into reality.
+    </p>
+    <a class="btn" href="#projects">Explore My Work</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about">
+        <p>
+            I am pursuing B.Tech in Computer Science and Engineering
+            (CSE Core) at Chandigarh University.
+            I am currently learning Python and C programming
+            and exploring software development, artificial intelligence
+            and computer vision.
+            I also enjoy video editing and creative work.
+            I believe in continuous learning and practical experience.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>My Skills & Learning</h2>
+    <div class="skills">
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Python and C Programming (Learning)</p>
+        </div>
+        <div class="card">
+            <h3>Technology</h3>
+            <p>Artificial Intelligence and Computer Vision</p>
+        </div>
+        <div class="card">
+            <h3>Tools</h3>
+            <p>GitHub and VS Code</p>
+        </div>
+        <div class="card">
+            <h3>Creative Skills</h3>
+            <p>Video Editing and Creative Content</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Hand Gesture Recognition</h3>
+            <p>
+                A project exploring hand tracking and gesture-based
+                screen control using Python and computer vision.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Motion Detection</h3>
+            <p>
+                A project exploring motion detection concepts
+                through programming.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Certification</h2>
+    <div class="card" style="text-align:center;">
+        <h3>IBM AI Fundamentals</h3>
+        <p>IBM SkillsBuild</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Let's Connect</h2>
+    <p>Feel free to explore my professional profiles.</p>
+    <div class="contact-links">
+        <a href="https://www.linkedin.com/in/madhu-sharma-0b136141b/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/madhu-sharma07" target="_blank">GitHub</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Madhu Sharma | Personal Portfolio
+</footer>
+
+</body>
+</html>
